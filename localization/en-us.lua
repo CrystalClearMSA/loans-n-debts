@@ -2,11 +2,11 @@ return {
     descriptions = {
         Mod = {
             loansndebts = {
-                name = "{C:money}Loans{} & {C:red}Debts{}",
+                name = "Loans & Debts",
                 text = {
                     "{C:attention}Vanilla+{} Mod with new Jokers, Stakes, and much more",
                     "Recommended to play in combination with {C:attention}Extra Credit{}",
-                    "{f:9}https://github.com/GuilloryCraft/ExtraCredit{}",
+                    "and {C:attention}Card Sleeves{}",
                     "Have Fun :)"
                 }
             }
@@ -120,7 +120,7 @@ return {
                     "At end of round, create",
                     "{C:attention}#1#{} {C:dark_edition}Negative{} {C:planet}Planet{} cards",
                     "{C:inactive}(Press {C:attention}Switch{C:inactive} to switch sides)",
-                    "{s:0.8}BT - Ima",
+                    "{s:0.6}BT - Ima",
                 },
             },
             j_lnd_vinyl_2 = {
@@ -129,7 +129,7 @@ return {
                     "At end of round, gain",
                     "a random {C:attention}Booster Tag{}",
                     "{C:inactive}(Press {C:attention}Switch{C:inactive} to switch sides)",
-                    "{s:0.8}Sparklehorse - Vivadixiesubmarinetransmissionplot",
+                    "{s:0.6}Sparklehorse - Vivadixiesubmarinetransmissionplot",
                 },
             },
             j_lnd_vinyl_3 = {
@@ -138,7 +138,7 @@ return {
                     "At end of round, create",
                     "{C:attention}#1#{} {C:dark_edition}Negative{} {C:tarot}Tarot{} cards",
                     "{C:inactive}(Press {C:attention}Switch{C:inactive} to switch sides)",
-                    "{s:0.8}Queens of the Stone Age - ...Like Clockwork",
+                    "{s:0.6}Queens of the Stone Age - ...Like Clockwork",
                 },
             },
             j_lnd_vinyl_4 = {
@@ -147,7 +147,7 @@ return {
                     "At end of round, gain a",
                     "random non-{C:attention}Booster{} {C:attention}Tag{}",
                     "{C:inactive}(Press {C:attention}Switch{C:inactive} to switch sides)",
-                    "{s:0.8}Kraftwerk - Trans Europa Express",
+                    "{s:0.6}Kraftwerk - Trans Europa Express",
                 },
             },
             j_lnd_vinyl_5 = {
@@ -156,7 +156,7 @@ return {
                     "At end of round, create a",
                     "{C:dark_edition}Negative{} {C:spectral}Spectral{} card",
                     "{C:inactive}(Press {C:attention}Switch{C:inactive} to switch sides)",
-                    "{s:0.8}Tropical Fuck Storm - A Laughing Death in Meatspace",
+                    "{s:0.6}Massive Attack - Heligoland",
                 },
             },
             j_lnd_tuna = {
