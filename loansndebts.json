@@ -1,0 +1,17 @@
+{
+	"id": "loansndebts",
+	"name": "loansndebts",
+	"display_name": "Loans n' Debts",
+	"author": ["notextify, Crystal Clear"],
+	"description": "a Balatro mod made to improve on all sorts of aspect about the original game with new jokers, stakes, mechanics and more!",
+	"prefix": "lnd",
+	"main_file": "loansndebts.lua",
+	"priority": 0,
+	"badge_colour": "F5CF27",
+	"badge_text_colour": "FFFFFF",
+	"version": "1.0.0",
+	"dependencies": [
+		"Steamodded (>=1.0.0~BETA-1501a)",
+		"Talisman (>=2.7)"
+	]
+}
