@@ -198,6 +198,19 @@ local function replay_hand(record, context)
     }))
 end
 
+local amazing_songs = {
+    { x = 5, y = 4 },
+    { x = 8, y = 4 },
+    { x = 9, y = 4 },
+    { x = 9, y = 5 },
+}
+local function songsroll()
+    if G.STAGE == G.STAGES.RUN then
+        return pseudorandom("amazing_songs", 1, #amazing_songs)
+    end
+    return math.random(1, #amazing_songs)
+end
+
 SMODS.Joker {
     key = "digital",
     blueprint_compat = false,
@@ -207,7 +220,25 @@ SMODS.Joker {
     pos = { x = 5, y = 4 },
     soul_pos = { x = 2, y = 3},
     atlas = "LnDJokers",
-    config = { extra = { mode = "leech" } },
+    config = { extra = { mode = "leech", goodsongs = nil } },
+
+    set_ability = function(self, card, initial, delay_sprites)
+        if not card.ability.extra.goodsongs then
+            card.ability.extra.goodsongs = songsroll()
+        end
+    end,
+    
+    update = function(self, card, dt)
+        if not (self.discovered or card.bypass_discovery_center) then return end
+        local idx = card.ability and card.ability.extra and card.ability.extra.goodsongs
+        local center = card.children and card.children.center
+        local cover = idx and amazing_songs[idx]
+        if not (center and cover) then return end
+
+        if center.sprite_pos.x ~= cover.x or center.sprite_pos.y ~= cover.y then
+            center:set_sprite_pos(cover)
+        end
+    end,
 
     loc_vars = function(self, info_queue, card)
         local record = card.ability.extra.record
