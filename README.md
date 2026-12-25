@@ -10,6 +10,9 @@ A Balatro mod made to improve on all sorts of aspects of the original game with 
 
 > This mod was made with [Extra Credit](https://github.com/GuilloryCraft/ExtraCredit) and [CardSleeves](https://github.com/larswijn/CardSleeves) in mind.
 
+## Requirements
+Steamodded 26.1002.0 or newer (26.1223.0 recommended) and Talisman.
+
 ## Credits
 Created by **notextify** & **Crystal Clear**
 
