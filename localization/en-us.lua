@@ -2,9 +2,10 @@ return {
     descriptions = {
         Mod = {
             loansndebts = {
-                name = "Loans & Debts",
+                name = "{C:money}Loans{} n' {C:red}Debts{}",
                 text = {
                     "{C:attention}Vanilla+{} Mod with new Jokers, Stakes, and much more",
+                    "Recommended Steamodded version: {C:attention}26.1223.0{}",
                     "Recommended to play in combination with {C:attention}Extra Credit{}",
                     "and {C:attention}Card Sleeves{}",
                     "Have Fun :)"
